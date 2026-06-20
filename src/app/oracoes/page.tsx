@@ -112,6 +112,7 @@ export default function OracoesPage() {
               letterSpacing: "0.05em",
               textTransform: "uppercase",
               lineHeight: 1.15,
+              textAlign: "center",
             }}
           >
             Orações Comuns
@@ -123,6 +124,7 @@ export default function OracoesPage() {
               color: "rgba(255,255,255,0.75)",
               margin: "0",
               fontStyle: "italic",
+              textAlign: "center",
             }}
           >
             Tesouro espiritual da Igreja Católica

@@ -13,6 +13,7 @@ export function Footer() {
     >
       <div style={{ fontSize: "13px", color: "var(--text3)", fontFamily: "system-ui, sans-serif", lineHeight: 1.6 }}>
         <div>Paróquia † {new Date().getFullYear()}</div>
+        <div style={{ marginTop: "0.25rem" }}>Ministrado por Andressa Regattieri</div>
         <div style={{ marginTop: "0.25rem" }}>
           Desenvolvido por{" "}
           <a
