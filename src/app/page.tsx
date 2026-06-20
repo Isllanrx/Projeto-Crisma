@@ -29,8 +29,28 @@ export default function Home() {
           overflow: "hidden",
         }}
       >
-        {/* Topbar Action (Desktop) */}
-        <div className="hidden md:flex" style={{ position: "absolute", top: "1.25rem", right: "1.5rem", zIndex: 50 }}>
+        {/* Topbar Actions (Desktop & Mobile) */}
+        <div style={{ position: "absolute", top: "1.25rem", right: "1.5rem", zIndex: 50, display: "flex", gap: "0.75rem", alignItems: "center" }}>
+          <a 
+            href="/oracoes"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "0.4rem",
+              background: "rgba(255,255,255,0.1)",
+              color: "#fff",
+              padding: "0.4rem 0.8rem",
+              borderRadius: "8px",
+              fontFamily: "system-ui, sans-serif",
+              fontSize: "13px",
+              fontWeight: 600,
+              textDecoration: "none",
+              backdropFilter: "blur(4px)"
+            }}
+          >
+            <BookHeart size={16} color="var(--gold-bright)" />
+            <span>Orações</span>
+          </a>
           <ThemeToggle />
         </div>
         {/* Gradiente de profundidade */}
