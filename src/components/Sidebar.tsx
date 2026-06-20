@@ -1,29 +1,23 @@
 "use client";
 
+import { corMap, encontros, secoes } from "@/data/encontros";
+import { BookHeart, BookOpen, Droplets, Flame, Globe, Heart, Home, Landmark, Send } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import {
-  Flame, BookOpen, Droplets, Heart, Landmark, Globe, Send,
-  BookHeart, Home
-} from "lucide-react";
-import { encontros, secoes, corMap } from "@/data/encontros";
-import { ThemeToggle } from "./ThemeToggle";
 
 const secaoIcons: Record<string, React.ComponentType<{ size?: number; strokeWidth?: number; color?: string }>> = {
-  "Iniciação Cristã":     Flame,
-  "Liturgia e Fé":        BookHeart,
-  "Sacramentos":          Droplets,
-  "Sagrada Escritura":    BookOpen,
-  "Vida Cristã":          Heart,
-  "História e Teologia":  Landmark,
+  "Iniciação Cristã": Flame,
+  "Liturgia e Fé": BookHeart,
+  Sacramentos: Droplets,
+  "Sagrada Escritura": BookOpen,
+  "Vida Cristã": Heart,
+  "História e Teologia": Landmark,
   "Escatologia e Missão": Globe,
 };
 
 export function Sidebar() {
   const pathname = usePathname();
-  const idAtual = pathname.startsWith("/encontro/")
-    ? parseInt(pathname.split("/")[2], 10)
-    : null;
+  const idAtual = pathname.startsWith("/encontro/") ? parseInt(pathname.split("/")[2], 10) : null;
 
   return (
     <nav
@@ -93,7 +87,7 @@ export function Sidebar() {
               lineHeight: 1,
             }}
           >
-            21 encontros
+            Encontros
           </div>
         </div>
       </Link>
@@ -198,11 +192,12 @@ export function Sidebar() {
           gap: "0.25rem",
         }}
       >
+        <span style={{ fontSize: "11px", color: "var(--text3)", fontFamily: "system-ui, sans-serif" }}>Paróquia † {new Date().getFullYear()}</span>
         <span style={{ fontSize: "11px", color: "var(--text3)", fontFamily: "system-ui, sans-serif" }}>
-          Paróquia † {new Date().getFullYear()}
-        </span>
-        <span style={{ fontSize: "11px", color: "var(--text3)", fontFamily: "system-ui, sans-serif" }}>
-          Desenvolvido por <a href="https://br.linkedin.com/in/isllantoso" target="_blank" rel="noopener noreferrer" style={{ color: "var(--primary-dim)", textDecoration: "none", fontWeight: 600 }}>Isllan Toso</a>
+          Desenvolvido por{" "}
+          <a href="https://br.linkedin.com/in/isllantoso" target="_blank" rel="noopener noreferrer" style={{ color: "var(--primary-dim)", textDecoration: "none", fontWeight: 600 }}>
+            Isllan Toso
+          </a>
         </span>
       </div>
     </nav>

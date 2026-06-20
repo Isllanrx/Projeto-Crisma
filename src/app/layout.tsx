@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Lora, Inter, Cinzel } from "next/font/google";
+import { Cinzel, Inter, Lora } from "next/font/google";
 import "./globals.css";
 
 const lora = Lora({
@@ -24,7 +24,7 @@ const cinzel = Cinzel({
 
 export const metadata: Metadata = {
   title: "Crisma — Formação para a Confirmação",
-  description: "Material de estudo para os catequizandos da Crisma. Acompanhe os 21 encontros de formação para o Sacramento da Confirmação.",
+  description: "Material de estudo para os catequizandos da Crisma. Acompanhe os Encontros de formação para o Sacramento da Confirmação.",
 };
 
 export default function RootLayout({

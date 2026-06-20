@@ -1,7 +1,9 @@
 <!-- BEGIN:nextjs-agent-rules -->
+
 # This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+
 <!-- END:nextjs-agent-rules -->
 
 ---
@@ -24,20 +26,20 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 ## Onde cada coisa fica
 
-| O que precisar | Onde procurar |
-|---------------|---------------|
-| Cores e tokens | `src/app/globals.css` |
-| Metadados dos 21 encontros | `src/data/encontros.ts` |
-| Conteúdo de cada encontro | `src/content/encontro-NN.tsx` |
-| Componentes de UI | `src/components/` |
-| Imagens extraídas | `public/imagens/encontroN/imageN.png` |
-| Arquitetura detalhada | `.claude/context/architecture.md` |
-| Padrões de código | `.claude/context/coding-standards.md` |
+| O que precisar            | Onde procurar                         |
+| ------------------------- | ------------------------------------- |
+| Cores e tokens            | `src/app/globals.css`                 |
+| Metadados dos Encontros   | `src/data/encontros.ts`               |
+| Conteúdo de cada encontro | `src/content/encontro-NN.tsx`         |
+| Componentes de UI         | `src/components/`                     |
+| Imagens extraídas         | `public/imagens/encontroN/imageN.png` |
+| Arquitetura detalhada     | `.claude/context/architecture.md`     |
+| Padrões de código         | `.claude/context/coding-standards.md` |
 
 ## Ao adicionar conteúdo
 
 1. Criar `src/content/encontro-NN.tsx` exportando um default component sem props
-2. Todos os 21 encontros já têm entrada em `src/data/encontros.ts`
+2. Todos os Encontros já têm entrada em `src/data/encontros.ts`
 3. Verificar imagens em `public/imagens/encontroN/` (rodar `python conversor/extract_images.py` se vazio)
 
 ---
@@ -92,6 +94,7 @@ Todo projeto deve ter essa estrutura. Criar automaticamente ao iniciar um projet
 ```
 
 **Regras dos arquivos de contexto:**
+
 - `context/*.md` — fatos permanentes, não estado temporário
 - `plans/current-sprint.md` — sempre com data `updated:` no frontmatter
 - `decisions/adr-NNN.md` — registrar toda decisão arquitetural relevante com contexto + alternativas consideradas
@@ -104,18 +107,21 @@ Todo projeto deve ter `.claudeignore` na raiz para evitar leitura de arquivos ir
 ## Padrões de Código — Cross-Project
 
 **Segurança:**
+
 - SQL sempre parametrizado — zero concatenação/f-string em queries
 - Secrets nunca em variáveis públicas (ex: `NEXT_PUBLIC_*`, `os.environ` logado)
 - MIME type de uploads validado com whitelist estática
 - Rate limiting em endpoints de autenticação
 
 **Qualidade:**
+
 - Sem `console.log` / `print()` em produção — usar logger estruturado
 - Sem `any` implícito em TypeScript — modo `strict: true`
 - Erros: capturar com contexto suficiente para diagnóstico, não suprimir silenciosamente
 - Testes: não mockar o banco quando o teste valida comportamento de persistência
 
 **Git:**
+
 - Commits apenas quando explicitamente pedido
 - Nunca `--no-verify`, nunca `--force` em main/master sem confirmação explícita
 - Mensagens de commit: foco no "porquê", não no "o quê"
@@ -134,8 +140,14 @@ Todo projeto deve ter `.claudeignore` na raiz para evitar leitura de arquivos ir
 - Antes de usar memória como fato: verificar se o arquivo/função ainda existe no código atual
 - Atualizar memória desatualizada em vez de criar duplicata
 
-*Padrão: Global CLAUDE.md 2026 · Isllan Toso · Atualizado: 2026-06-20*
+_Padrão: Global CLAUDE.md 2026 · Isllan Toso · Atualizado: 2026-06-20_
 
 ---
+
 ## Memória Automática de Estado
-- As rotas, tema dinâmico, justificação de textos e o quiz de gamificação foram 100% implementados e estabilizados no dia 2026-06-20 sob as regras do Padrão 2026. Em caso de atualizações de layout futuras, garantir que essas diretrizes não sejam sobrescritas.
+
+- As rotas, tema dinâmico, justificação de textos e o quiz de gamificação foram 100% implementados e estabilizados sob as regras do Padrão 2026.
+- **EnhancedImage**: Todas as imagens agora usam o wrapper `<EnhancedImage>` que fornece proporção 16:9 padronizada, fundo estendido borrado e proteção contra distorções via `object-fit: contain`. Next.js hydration warnings de aspect-ratio foram contornados com `style={{ width: "auto", height: "auto" }}` na imagem interna.
+- **Navegação Restritiva (Gamificação)**: O fluxo de navegação entre módulos força o usuário a ler o texto através do `PagedContent` e concluir o `Quiz` obrigatoriamente para desbloquear o link para o "Próximo Encontro".
+- **Footers e Datas**: O footer é global (componente `<Footer />`) com ano dinâmico usando Node/React APIs.
+- O projeto está 100% livre de erros no `npm run build` (Turbopack SSG), com imagens otimizadas e paths linux-case-sensitive corrigidos (preparado para Vercel).
