@@ -48,7 +48,7 @@ __pycache__/
 conversor/converted/
 
 # Imagens extraídas (regeneráveis com: python conversor/extract_images.py)
-public/imagens/
+# public/imagens/
 
 # Editor
 .idea/

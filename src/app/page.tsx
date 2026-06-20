@@ -112,7 +112,7 @@ export default function Home() {
                 textTransform: "uppercase",
               }}
             >
-              {total} encontros
+              Encontros
             </span>
             <div style={{ width: "48px", height: "1px", background: "rgba(255,255,255,0.2)" }} />
           </div>
