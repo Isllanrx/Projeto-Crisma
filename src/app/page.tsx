@@ -108,7 +108,10 @@ export default function Home() {
               textAlign: "center",
             }}
           >
-            Sacramento da Confirmação
+            Sacramento da Confirmação<br />
+            <span style={{ display: "block", marginTop: "0.5rem", fontSize: "0.95rem", opacity: 0.9 }}>
+              Ministrado por Andressa Regattieri
+            </span>
           </p>
 
           {/* Divisor ornamental */}
