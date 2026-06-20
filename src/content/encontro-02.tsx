@@ -1,4 +1,5 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro02() {
@@ -20,8 +21,8 @@ export default function Encontro02() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro2/image1.png" alt="Quaresma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro2/image2.png" alt="Calendário da Quaresma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro2/image1.png" alt="Quaresma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro2/image2.png" alt="Calendário da Quaresma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>Desde quando a Quaresma foi instituída?</h2>
@@ -83,7 +84,7 @@ export default function Encontro02() {
         afastar um hábito ruim. O importante é que te faça lembrar de Cristo.
       </ContentBlock>
 
-      <Image src="/imagens/encontro2/image3.png" alt="Penitência quaresmal" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto", margin: "1rem 0" }} />
+      <EnhancedImage src="/imagens/encontro2/image3.png" alt="Penitência quaresmal" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "auto", height: "auto", margin: "1rem 0" }} />
 
       <h3>A Oração</h3>
       <p>
@@ -129,7 +130,7 @@ export default function Encontro02() {
       </p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginTop: "1rem" }}>
-        <Image src="/imagens/encontro2/image4.png" alt="Campanha da Fraternidade" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro2/image4.png" alt="Campanha da Fraternidade" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );

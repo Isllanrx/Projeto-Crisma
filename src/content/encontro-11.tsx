@@ -1,4 +1,5 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro11() {
@@ -18,7 +19,7 @@ export default function Encontro11() {
 
       <h2>Parábola do Bom Samaritano — Lucas 10,25-37</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <Image src="/imagens/encontro11/image1.png" alt="Bom Samaritano" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro11/image1.png" alt="Bom Samaritano" width={280} height={200} priority style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         Um homem foi assaltado e deixado semimorto. Um sacerdote e um levita passaram e não o
@@ -36,7 +37,7 @@ export default function Encontro11() {
 
       <h2>Parábola dos Trabalhadores da Vinha — Mateus 20,1-16</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <Image src="/imagens/encontro11/image2.png" alt="Trabalhadores da Vinha" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro11/image2.png" alt="Trabalhadores da Vinha" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         Um proprietário contratou trabalhadores de manhã, ao meio-dia e ao final da tarde, pagando
@@ -50,7 +51,7 @@ export default function Encontro11() {
 
       <h2>Parábola do Grão de Mostarda — Mateus 13,31-32</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <Image src="/imagens/encontro11/image3.png" alt="Grão de Mostarda" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro11/image3.png" alt="Grão de Mostarda" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <ContentBlock type="verse" label="Mt 13,31-32">
         "O Reino dos céus é como um grão de mostarda que um homem plantou em seu campo. Embora
@@ -61,7 +62,7 @@ export default function Encontro11() {
 
       <h2>Parábola do Filho Pródigo — Lucas 15,11-32</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <Image src="/imagens/encontro11/image4.png" alt="Filho Pródigo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro11/image4.png" alt="Filho Pródigo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         Um filho pediu a herança ao pai, foi para terras distantes e desperdiçou tudo. Na miséria,

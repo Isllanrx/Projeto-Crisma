@@ -1,6 +1,8 @@
 import { Flame, BookOpen, Droplets, Heart, Landmark, Globe, BookHeart } from "lucide-react";
 import { encontros, secoes } from "@/data/encontros";
 import { LessonCard } from "@/components/LessonCard";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { Footer } from "@/components/Footer";
 
 const secaoIcons: Record<string, React.ComponentType<{ size?: number; strokeWidth?: number; color?: string }>> = {
   "Iniciação Cristã":     Flame,
@@ -27,6 +29,10 @@ export default function Home() {
           overflow: "hidden",
         }}
       >
+        {/* Topbar Action (Desktop) */}
+        <div className="hidden md:flex" style={{ position: "absolute", top: "1.25rem", right: "1.5rem", zIndex: 50 }}>
+          <ThemeToggle />
+        </div>
         {/* Gradiente de profundidade */}
         <div
           aria-hidden
@@ -65,6 +71,7 @@ export default function Home() {
               letterSpacing: "0.05em",
               textTransform: "uppercase",
               lineHeight: 1.15,
+              textAlign: "center",
             }}
           >
             Formação para a Crisma
@@ -78,6 +85,7 @@ export default function Home() {
               margin: "0 0 1.5rem",
               fontStyle: "italic",
               lineHeight: 1.5,
+              textAlign: "center",
             }}
           >
             Sacramento da Confirmação
@@ -200,6 +208,7 @@ export default function Home() {
           );
         })}
       </div>
+      <Footer />
     </>
   );
 }

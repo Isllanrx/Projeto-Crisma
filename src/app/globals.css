@@ -78,6 +78,60 @@
   --teal-text:     #134E4A;
 }
 
+html[data-theme="dark"] {
+  /* ── Roxo litúrgico ─ */
+  --primary:       #8B5CF6;   /* violet-500 */
+  --primary-dim:   #A78BFA;   /* violet-400 */
+  --primary-deep:  #0F0E13;   /* background profundo */
+  --primary-bg:    #2E1B4E;   /* roxo escuro bg */
+  --primary-text:  #DDD6FE;   /* roxo claro texto */
+
+  /* ── Dourado sagrado ─ */
+  --gold:          #F59E0B;   /* amber-500 */
+  --gold-bright:   #FBBF24;   /* amber-400 */
+  --gold-bg:       #451A03;   /* amber-950 */
+  --gold-text:     #FEF3C7;   /* amber-100 */
+
+  /* ── Outras cores litúrgicas ─ */
+  --green:         #10B981;
+  --green-bg:      #064E3B;
+  --green-text:    #D1FAE5;
+
+  --red:           #EF4444;
+  --red-bg:        #7F1D1D;
+  --red-text:      #FEE2E2;
+
+  --blue:          #3B82F6;
+  --blue-bg:       #1E3A8A;
+  --blue-text:     #DBEAFE;
+
+  --teal:          #14B8A6;
+  --teal-bg:       #115E59;
+  --teal-text:     #CCFBF1;
+
+  /* ── Superfícies (neutros) ─ */
+  --bg:            #0B0B0C;
+  --bg2:           #141416;
+  --bg3:           #242428;
+  --card:          #18181A;
+  --card-raised:   #222226;
+
+  /* ── Texto ─ */
+  --text:          #F3F4F6;
+  --text2:         #D1D5DB;
+  --text3:         #9CA3AF;
+
+  /* ── Bordas ─ */
+  --border:        #27272A;
+  --border2:       #3F3F46;
+
+  /* ── Sombras ─ */
+  --shadow-sm:     0 1px 3px rgba(0,0,0,0.3), 0 1px 2px rgba(0,0,0,0.2);
+  --shadow:        0 4px 12px rgba(0,0,0,0.3), 0 2px 4px rgba(0,0,0,0.2);
+  --shadow-lg:     0 10px 25px rgba(0,0,0,0.35), 0 4px 10px rgba(0,0,0,0.25);
+}
+
+
 @theme inline {
   --color-background: var(--bg);
   --color-foreground: var(--text);
@@ -128,9 +182,9 @@ h3 {
   color: var(--text2);
 }
 
-p  { margin: 0 0 0.9rem; }
+p  { margin: 0 0 0.9rem; text-align: justify; }
 ul, ol { margin: 0 0 0.9rem; padding-left: 1.6rem; }
-li { margin-bottom: 0.35rem; }
+li { margin-bottom: 0.35rem; text-align: justify; }
 a  { color: var(--primary); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
@@ -165,6 +219,27 @@ tr:last-child td { border-bottom: none; }
 tr:nth-child(even) { background: var(--bg2); }
 tr:nth-child(even) td { color: var(--text2); }
 
+@media (max-width: 768px) {
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap; /* Evita que as colunas fiquem espremidas e forcem alturas gigantescas no mobile */
+    font-size: 13px;
+  }
+  
+  td, th {
+    padding: 0.75rem 1rem; /* Mais respiro para toque na tela */
+  }
+
+  p, li {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left; /* Justificado em mobile cria "rios" em branco; alinhado à esquerda é muito melhor pra UX */
+  }
+}
+
 /* ══ Scrollbar ══════════════════════════════════ */
 ::-webkit-scrollbar { width: 4px; height: 4px; }
 ::-webkit-scrollbar-track { background: transparent; }
@@ -175,3 +250,13 @@ tr:nth-child(even) td { color: var(--text2); }
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(91,33,182,0.4);
 }
+
+/* ══ Imagens com background estendido dinâmico ══════ */
+/* A estilização agora é feita pelo componente EnhancedImage */
+
+/* Desativa os agrupamentos lado a lado antigos apenas para containers que possuem imagens diretamente */
+.encontro-conteudo div[style*="display: flex"]:has(> img),
+.encontro-conteudo div[style*="display:flex"]:has(> img) {
+  display: block !important;
+}
+

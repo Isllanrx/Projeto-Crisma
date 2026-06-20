@@ -1,4 +1,5 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro05() {
@@ -10,7 +11,7 @@ export default function Encontro05() {
       </p>
 
       <div style={{ margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro5/image1.png" alt="Espiritualidade" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto" }} />
+        <EnhancedImage src="/imagens/encontro5/image1.png" alt="Espiritualidade" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "auto", height: "auto" }} />
       </div>
 
       <ContentBlock type="definition" label="Reflexão">
@@ -39,8 +40,8 @@ export default function Encontro05() {
       <h2>Exemplos de Fé</h2>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro5/image2.png" alt="Noé" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro5/image3.png" alt="Abraão" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro5/image2.jpeg" alt="Noé" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro5/image3.jpeg" alt="Abraão" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h3>Noé</h3>

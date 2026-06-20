@@ -1,4 +1,5 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro09() {
@@ -42,7 +43,7 @@ export default function Encontro09() {
 
       <h2>As Quatro Vocações</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro9/image1.png" alt="Vocações" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro9/image1.png" alt="Vocações" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h3>1. Vocação Sacerdotal</h3>
@@ -113,7 +114,7 @@ export default function Encontro09() {
       </ul>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro9/image2.png" alt="Discernimento vocacional" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro9/image2.png" alt="Discernimento vocacional" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );

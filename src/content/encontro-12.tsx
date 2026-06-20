@@ -1,11 +1,12 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro12() {
   return (
     <>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0 1.5rem" }}>
-        <Image src="/imagens/encontro12/image1.png" alt="Mês das Missões" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro12/image1.png" alt="Mês das Missões" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <p>
@@ -60,7 +61,7 @@ export default function Encontro12() {
 
       <h2>A Parábola do Semeador — Mateus 13,1-9</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro12/image2.png" alt="Parábola do Semeador" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro12/image2.png" alt="Parábola do Semeador" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         "Um semeador saiu a semear. E, semeando, parte da semente caiu ao longo do caminho; os
@@ -83,7 +84,7 @@ export default function Encontro12() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro12/image3.png" alt="Missão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro12/image3.png" alt="Missão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );

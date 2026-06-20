@@ -33,7 +33,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={`${lora.variable} ${inter.variable} ${cinzel.variable} h-full`}>
+    <html lang="pt-BR" className={`${lora.variable} ${inter.variable} ${cinzel.variable} h-full`} suppressHydrationWarning data-scroll-behavior="smooth">
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                var theme = localStorage.getItem('theme') || 'light';
+                document.documentElement.setAttribute('data-theme', theme);
+              })()
+            `,
+          }}
+        />
+      </head>
       <body className="min-h-full">{children}</body>
     </html>
   );

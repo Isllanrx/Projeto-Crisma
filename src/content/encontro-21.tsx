@@ -1,11 +1,12 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock, Steps } from "@/components/ContentBlock";
 
 export default function Encontro21() {
   return (
     <>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0 1.5rem" }}>
-        <Image src="/imagens/encontro21/image1.png" alt="Missão do Crismado" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro21/image1.png" alt="Missão do Crismado" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <p>
@@ -42,7 +43,7 @@ export default function Encontro21() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro21/image2.png" alt="Óleos Sagrados" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro21/image2.png" alt="Óleos Sagrados" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>O Rito da Crisma</h2>
@@ -77,8 +78,8 @@ export default function Encontro21() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro21/image3.png" alt="Unção com Crisma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro21/image4.png" alt="Imposição das mãos" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro21/image3.png" alt="Unção com Crisma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro21/image4.png" alt="Imposição das mãos" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>Os Dons do Espírito Santo</h2>

@@ -1,4 +1,5 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro06() {
@@ -11,8 +12,8 @@ export default function Encontro06() {
       </p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro6/image1.png" alt="Maria" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro6/image2.png" alt="Casamento de Maria e José" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro6/image1.png" alt="Maria" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro6/image2.png" alt="Casamento de Maria e José" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>Citações Bíblicas sobre Maria</h2>
@@ -123,8 +124,8 @@ export default function Encontro06() {
       </ul>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro6/image3.png" alt="Aparições de Nossa Senhora" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro6/image4.png" alt="Nossa Senhora Aparecida" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro6/image3.png" alt="Aparições de Nossa Senhora" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro6/image4.png" alt="Nossa Senhora Aparecida" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>Assunção de Maria</h2>

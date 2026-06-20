@@ -7,6 +7,7 @@ import {
   BookHeart, Home
 } from "lucide-react";
 import { encontros, secoes, corMap } from "@/data/encontros";
+import { ThemeToggle } from "./ThemeToggle";
 
 const secaoIcons: Record<string, React.ComponentType<{ size?: number; strokeWidth?: number; color?: string }>> = {
   "Iniciação Cristã":     Flame,
@@ -33,7 +34,7 @@ export function Sidebar() {
         height: "100vh",
         position: "sticky",
         top: 0,
-        overflowY: "auto",
+        overflowY: "hidden",
         background: "var(--card)",
         borderRight: "1px solid var(--border)",
         display: "flex",
@@ -180,6 +181,29 @@ export function Sidebar() {
             </div>
           );
         })}
+      </div>
+
+      {/* Footer */}
+      <div
+        style={{
+          padding: "1.25rem 1rem",
+          borderTop: "1px solid var(--border)",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "center",
+          alignItems: "center",
+          background: "var(--card)",
+          flexShrink: 0,
+          textAlign: "center",
+          gap: "0.25rem",
+        }}
+      >
+        <span style={{ fontSize: "11px", color: "var(--text3)", fontFamily: "system-ui, sans-serif" }}>
+          Paróquia † {new Date().getFullYear()}
+        </span>
+        <span style={{ fontSize: "11px", color: "var(--text3)", fontFamily: "system-ui, sans-serif" }}>
+          Desenvolvido por <a href="https://br.linkedin.com/in/isllantoso" target="_blank" rel="noopener noreferrer" style={{ color: "var(--primary-dim)", textDecoration: "none", fontWeight: 600 }}>Isllan Toso</a>
+        </span>
       </div>
     </nav>
   );

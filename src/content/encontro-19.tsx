@@ -1,11 +1,12 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro19() {
   return (
     <>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0 1.5rem" }}>
-        <Image src="/imagens/encontro19/image1.png" alt="Reforma Protestante" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro19/image1.png" alt="Reforma Protestante" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>Contexto da Reforma</h2>
@@ -70,7 +71,7 @@ export default function Encontro19() {
 
       <h3>Companhia de Jesus — Os Jesuítas</h3>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro19/image2.png" alt="Inácio de Loyola" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro19/image2.png" alt="Inácio de Loyola" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <ContentBlock type="definition" label="Companhia de Jesus (1540)">
         Fundada por <strong>Santo Inácio de Loyola</strong> (basco, ex-militar), a Companhia

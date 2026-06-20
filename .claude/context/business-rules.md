@@ -1,24 +1,11 @@
----
-updated: 2026-06-20
----
+# Regras de Negócio (Crisma)
 
-# Regras de Domínio
-
-## Conteúdo religioso
-- Os textos dos 21 encontros são conteúdo teológico católico — **nunca resumir, parafrasear ou alterar** o sentido original
-- Citações bíblicas devem manter livro, capítulo e versículo exatos (ex: Jo 10:10, não "João capítulo 10")
-- Citações do Catecismo (CIC) devem manter o número do parágrafo original
-
-## Documentos originais
-- Localização: `../documentos_crisma/` (fora do projeto)
-- São arquivos DOCX e PPTX — nunca modificar
-- Conversão sempre via Docling: `python convert_docs.py`
-- Imagens extraídas via: `python extract_images.py`
-
-## Sequência dos encontros
-- IDs 1–21 são fixos e correspondem à sequência pedagógica definida pela paróquia
-- Não reordenar, não mesclar, não dividir encontros
-
-## Público-alvo
-- Jovens crismandos (adolescentes) e catequistas
-- Interface deve ser clara, acessível e sem linguagem informal excessiva
+## Invariantes de Negócio
+1. **Tempo de Preparação:** O tempo de preparação para a Crisma dura aproximadamente **1 ano e meio**, justificado pela frequência de 2 a 3 encontros por mês (1 hora cada).
+2. **Quantidade de Encontros:** O programa possui exatamente 21 encontros estruturados.
+3. **Gamificação e Avaliação:**
+   - Ao final de cada módulo, o catequizando deve responder a um questionário de 15 perguntas.
+   - Distribuição de dificuldade: 5 Fáceis, 5 Médias, 5 Difíceis.
+   - Temática: Igreja Católica e Sacramentos.
+   - O sistema deve registrar e exibir "Acertos" e "Erros" para demonstrar o progresso do usuário.
+4. **Conteúdo Restrito:** O tom do conteúdo deve ser formativo, litúrgico e alinhado com a doutrina da Igreja Católica (ex: citações do Catecismo).

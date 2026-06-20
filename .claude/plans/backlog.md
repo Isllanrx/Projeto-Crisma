@@ -1,23 +1,10 @@
----
-updated: 2026-06-20
----
-
 # Backlog
 
-## Em andamento
-- [ ] Instalar Docling e executar conversão dos 21 documentos
-- [ ] Extrair imagens dos DOCX/PPTX com script Python
-- [ ] Criar arquivos `src/content/encontro-01.tsx` a `encontro-21.tsx`
-
-## Próximas tarefas
-- [ ] Criar layout compartilhado para páginas de encontro com Sidebar integrada ao `layout.tsx`
-- [ ] Adicionar favicon litúrgico (cruz ou símbolo de confirmação)
-- [ ] Inicializar repositório Git e conectar ao Vercel
-- [ ] Testar build de produção (`npm run build`)
-- [ ] Verificar responsividade em iOS/Android
-
-## Futuro
-- [ ] Quiz interativo ao final de cada encontro
-- [ ] Campo de busca no sidebar
-- [ ] Modo impressão (CSS @media print)
-- [ ] PWA offline para uso sem internet
+- [ ] Ajustar informação de tempo de preparação (1.5 anos) globalmente.
+- [ ] Aplicar text-align: justify em todo o texto para legibilidade.
+- [ ] Implementar suporte ao Tema Claro/Escuro de forma nativa no Next.js (provider / variáveis globais).
+- [ ] Corrigir tabelas cortadas em telas menores (`overflow-x-auto`).
+- [ ] Topbar simplificada no Mobile (Botão Home, Tema, Título do Módulo).
+- [ ] Aumentar e padronizar o tamanho de `next/image` nos módulos (compatibilidade de path linux Vercel).
+- [ ] Desenvolver Componente `Quiz` com validação de respostas e tracking de progresso.
+- [ ] Paginação dos conteúdos dos encontros.

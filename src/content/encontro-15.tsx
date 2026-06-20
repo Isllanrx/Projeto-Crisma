@@ -1,4 +1,5 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro15() {
@@ -6,7 +7,7 @@ export default function Encontro15() {
     <>
       <h2>Tempo do Advento</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <Image src="/imagens/encontro15/image1.png" alt="Advento" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro15/image1.png" alt="Advento" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         A palavra "advento" significa <strong>"vinda"</strong> ou <strong>"chegada"</strong>. O
@@ -43,7 +44,7 @@ export default function Encontro15() {
 
       <h3>A Coroa do Advento</h3>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <Image src="/imagens/encontro15/image2.png" alt="Coroa do Advento" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro15/image2.png" alt="Coroa do Advento" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         Composta por quatro velas, a coroa simboliza a luz que cresce à medida que a espera pelo
@@ -87,8 +88,8 @@ export default function Encontro15() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <Image src="/imagens/encontro15/image3.png" alt="Presépio" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro15/image4.png" alt="Natal" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro15/image3.png" alt="Presépio" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro15/image4.png" alt="Natal" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );

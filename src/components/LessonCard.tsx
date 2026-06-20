@@ -2,9 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Encontro, corMap } from "@/data/encontros";
 
-interface LessonCardProps extends Encontro {}
-
-export function LessonCard({ id, titulo, subtitulo, cor, badge, secao }: LessonCardProps) {
+export function LessonCard({ id, titulo, subtitulo, cor, badge }: Encontro) {
   const c = corMap[cor];
 
   return (

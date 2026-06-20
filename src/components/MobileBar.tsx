@@ -1,8 +1,9 @@
 "use client";
 
 import { useRouter, usePathname } from "next/navigation";
-import { ChevronLeft, ChevronRight, Home } from "lucide-react";
+import { Home } from "lucide-react";
 import { encontros } from "@/data/encontros";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function MobileBar() {
   const router = useRouter();
@@ -13,9 +14,7 @@ export function MobileBar() {
     : null;
 
   const idx = idAtual ? encontros.findIndex((e) => e.id === idAtual) : -1;
-  const anterior = idx > 0 ? encontros[idx - 1] : null;
-  const proximo  = idx >= 0 && idx < encontros.length - 1 ? encontros[idx + 1] : null;
-  const atual    = idx >= 0 ? encontros[idx] : null;
+  const atual = idx >= 0 ? encontros[idx] : null;
 
   return (
     <div
@@ -35,8 +34,10 @@ export function MobileBar() {
         style={{
           display: "flex",
           alignItems: "center",
-          gap: "0.5rem",
+          justifyContent: "space-between",
+          gap: "0.75rem",
           padding: "0.55rem 0.85rem",
+          height: "52px",
         }}
       >
         {/* Botão home */}
@@ -48,91 +49,26 @@ export function MobileBar() {
           <Home size={18} strokeWidth={2} />
         </button>
 
-        {/* Seletor / info do encontro atual */}
-        <div style={{ flex: 1, minWidth: 0 }}>
-          {atual ? (
-            <select
-              value={idAtual ?? ""}
-              onChange={(ev) => {
-                const val = ev.target.value;
-                if (val) router.push(`/encontro/${val}`);
-                else router.push("/");
-              }}
-              aria-label="Selecionar encontro"
-              style={{
-                width: "100%",
-                fontFamily: "system-ui, sans-serif",
-                fontSize: "13px",
-                fontWeight: 500,
-                color: "var(--text)",
-                background: "var(--bg2)",
-                border: "1px solid var(--border2)",
-                borderRadius: "var(--radius-sm)",
-                padding: "0 0.6rem",
-                height: "40px",
-                cursor: "pointer",
-                appearance: "auto",
-              }}
-            >
-              {encontros.map((e) => (
-                <option key={e.id} value={e.id}>
-                  {e.badge} — {e.titulo}
-                </option>
-              ))}
-            </select>
-          ) : (
-            <select
-              value=""
-              onChange={(ev) => {
-                const val = ev.target.value;
-                if (val) router.push(`/encontro/${val}`);
-              }}
-              aria-label="Selecionar encontro"
-              style={{
-                width: "100%",
-                fontFamily: "system-ui, sans-serif",
-                fontSize: "13px",
-                color: "var(--text)",
-                background: "var(--bg2)",
-                border: "1px solid var(--border2)",
-                borderRadius: "var(--radius-sm)",
-                padding: "0 0.6rem",
-                height: "40px",
-                cursor: "pointer",
-                appearance: "auto",
-              }}
-            >
-              <option value="">Selecionar encontro</option>
-              {encontros.map((e) => (
-                <option key={e.id} value={e.id}>
-                  {e.badge} — {e.titulo}
-                </option>
-              ))}
-            </select>
-          )}
+        {/* Título do módulo */}
+        <div style={{ flex: 1, minWidth: 0, textAlign: "center" }}>
+          <span
+            style={{
+              fontFamily: "var(--font-lora), Georgia, serif",
+              fontSize: "14px",
+              fontWeight: 700,
+              color: "var(--primary-dim)",
+              whiteSpace: "nowrap",
+              overflow: "hidden",
+              textOverflow: "ellipsis",
+              display: "block",
+            }}
+          >
+            {atual ? `${atual.badge}. ${atual.titulo}` : "Formação Crisma"}
+          </span>
         </div>
 
-        {/* Anterior */}
-        <button
-          onClick={() => anterior && router.push(`/encontro/${anterior.id}`)}
-          disabled={!anterior}
-          aria-label={anterior ? `Ir para: ${anterior.titulo}` : "Sem encontro anterior"}
-          title={anterior ? anterior.titulo : undefined}
-          style={{ ...iconBtn, opacity: anterior ? 1 : 0.3 }}
-        >
-          <ChevronLeft size={20} strokeWidth={2} />
-        </button>
-
-        {/* Próximo */}
-        <button
-          onClick={() => proximo && router.push(`/encontro/${proximo.id}`)}
-          disabled={!proximo}
-          aria-label={proximo ? `Ir para: ${proximo.titulo}` : "Sem próximo encontro"}
-          title={proximo ? proximo.titulo : undefined}
-          style={{ ...iconBtn, opacity: proximo ? 1 : 0.3 }}
-        >
-          <ChevronRight size={20} strokeWidth={2} />
-        </button>
+        {/* Alternar tema */}
+        <ThemeToggle />
       </div>
     </div>
   );

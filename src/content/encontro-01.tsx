@@ -1,12 +1,13 @@
-import Image from "next/image";
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
 export default function Encontro01() {
   return (
     <>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginBottom: "1.5rem" }}>
-        <Image src="/imagens/encontro1/image1.png" alt="Crisma — iniciação cristã" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro1/image2.png" alt="Crisma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image1.png" alt="Crisma — iniciação cristã" width={280} height={200} priority style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image2.png" alt="Crisma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <ContentBlock type="verse" label="Catecismo da Igreja Católica, p. 380">
@@ -37,12 +38,20 @@ export default function Encontro01() {
         e conduzir as pessoas à comunhão com Deus.
       </ContentBlock>
 
+      <h2>O Tempo de Preparação</h2>
+      <p>
+        A preparação para o sacramento da Confirmação (Crisma) normalmente dura cerca de 1 ano e meio. 
+        Essa duração é necessária por conta da frequência média dos encontros, que ocorrem de 2 a 3 vezes 
+        por mês, com duração de aproximadamente 1 hora cada. Esse tempo permite que o catequizando passe 
+        por um processo autêntico de amadurecer na fé e vivência comunitária.
+      </p>
+
       <h2>Dinâmica: Sentindo o Espírito Santo</h2>
       <p>Reflexão em grupo sobre a presença do Espírito Santo na vida de cada um.</p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginTop: "1.5rem" }}>
-        <Image src="/imagens/encontro1/image3.png" alt="Espírito Santo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <Image src="/imagens/encontro1/image4.png" alt="Reflexão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image3.png" alt="Espírito Santo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image4.png" alt="Reflexão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );
