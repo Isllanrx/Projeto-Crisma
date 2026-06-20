@@ -24,7 +24,7 @@ export default function Encontro07() {
 
       <h2>Batismo</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <EnhancedImage src="/imagens/encontro7/image1.png" alt="Batismo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro7/image1.webp" alt="Batismo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         O batismo é o primeiro sacramento e insere o fiel na vida cristã. Por ele, somos libertos
@@ -80,7 +80,7 @@ export default function Encontro07() {
 
       <h2>Matrimônio</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <EnhancedImage src="/imagens/encontro7/image2.png" alt="Matrimônio" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro7/image2.webp" alt="Matrimônio" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <ContentBlock type="verse" label="Mc 10,9 / Gn 1,28">
         "O que Deus uniu o homem não separe." — "Sede fecundos e multiplicai-vos."
@@ -111,7 +111,7 @@ export default function Encontro07() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro7/image3.png" alt="Os sete sacramentos" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto" }} />
+        <EnhancedImage src="/imagens/encontro7/image3.webp" alt="Os sete sacramentos" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto" }} />
       </div>
 
       <h2>Exemplos de Pecados Graves</h2>

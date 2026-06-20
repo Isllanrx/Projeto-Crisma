@@ -12,7 +12,7 @@ export default function Encontro14() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro14/image1.png" alt="Novembro — Almas" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro14/image1.webp" alt="Novembro — Almas" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <ContentBlock type="verse" label="2 Macabeus 12,46">
@@ -118,7 +118,7 @@ export default function Encontro14() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro14/image2.png" alt="Cemitério" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro14/image2.webp" alt="Cemitério" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );

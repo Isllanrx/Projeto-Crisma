@@ -6,7 +6,7 @@ export default function Encontro10() {
   return (
     <>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0 1.5rem" }}>
-        <EnhancedImage src="/imagens/encontro10/image1.jpeg" alt="Bíblia" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro10/image1.webp" alt="Bíblia" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <ContentBlock type="definition" label="O que é a Bíblia?">
@@ -45,7 +45,7 @@ export default function Encontro10() {
 
       <h2>História da Bíblia</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0" }}>
-        <EnhancedImage src="/imagens/encontro10/image2.png" alt="História da Bíblia" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro10/image2.webp" alt="História da Bíblia" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <ul>
         <li>O <strong>Pentateuco</strong> foi compilado por Moisés a partir de tradições orais e documentos existentes</li>

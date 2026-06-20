@@ -6,8 +6,8 @@ export default function Encontro01() {
   return (
     <>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginBottom: "1.5rem" }}>
-        <EnhancedImage src="/imagens/encontro1/image1.png" alt="Crisma — iniciação cristã" width={280} height={200} priority style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro1/image2.png" alt="Crisma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image1.webp" alt="Crisma — iniciação cristã" width={280} height={200} priority style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image2.webp" alt="Crisma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <ContentBlock type="verse" label="Catecismo da Igreja Católica, p. 380">
@@ -50,8 +50,8 @@ export default function Encontro01() {
       <p>Reflexão em grupo sobre a presença do Espírito Santo na vida de cada um.</p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", marginTop: "1.5rem" }}>
-        <EnhancedImage src="/imagens/encontro1/image3.png" alt="Espírito Santo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro1/image4.png" alt="Reflexão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image3.webp" alt="Espírito Santo" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro1/image4.webp" alt="Reflexão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );

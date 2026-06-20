@@ -17,8 +17,8 @@ export default function Encontro03() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro3/image1.png" alt="A Santa Missa" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro3/image2.png" alt="Chegada à igreja" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro3/image1.webp" alt="A Santa Missa" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro3/image2.webp" alt="Chegada à igreja" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>As Quatro Partes da Missa</h2>
@@ -74,8 +74,8 @@ export default function Encontro03() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro3/image3.png" alt="Consagração" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro3/image4.png" alt="Comunhão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro3/image3.webp" alt="Consagração" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro3/image4.webp" alt="Comunhão" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h3>4. Ritos Finais</h3>

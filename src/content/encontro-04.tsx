@@ -73,7 +73,7 @@ export default function Encontro04() {
       </p>
 
       <div style={{ margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro4/image1.png" alt="Ano litúrgico" width={560} height={320} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto" }} />
+        <EnhancedImage src="/imagens/encontro4/image1.webp" alt="Ano litúrgico" width={560} height={320} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto" }} />
       </div>
 
       <h3>Ciclo do Natal</h3>
@@ -98,7 +98,7 @@ export default function Encontro04() {
 
       <h2>Cores da Liturgia</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro4/image2.png" alt="Cores litúrgicas" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro4/image2.webp" alt="Cores litúrgicas" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <table>

@@ -63,8 +63,8 @@ export default function Encontro13() {
 
       <h2>A Sala das Promessas — Basílica de Aparecida</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro13/image1.png" alt="Sala das Promessas" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro13/image2.png" alt="Ex-votos" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro13/image1.webp" alt="Sala das Promessas" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro13/image2.webp" alt="Ex-votos" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
       <p>
         As grandes igrejas católicas possuem <em>salas das promessas</em>, locais onde os fiéis

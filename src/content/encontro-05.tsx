@@ -11,7 +11,7 @@ export default function Encontro05() {
       </p>
 
       <div style={{ margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro5/image1.png" alt="Espiritualidade" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "auto", height: "auto" }} />
+        <EnhancedImage src="/imagens/encontro5/image1.webp" alt="Espiritualidade" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "auto", height: "auto" }} />
       </div>
 
       <ContentBlock type="definition" label="Reflexão">
@@ -40,8 +40,8 @@ export default function Encontro05() {
       <h2>Exemplos de Fé</h2>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro5/image2.jpeg" alt="Noé" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro5/image3.jpeg" alt="Abraão" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro5/image2.webp" alt="Noé" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro5/image3.webp" alt="Abraão" width={200} height={160} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h3>Noé</h3>
