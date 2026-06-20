@@ -149,7 +149,7 @@ export default function OracoesPage() {
             style={{
               background: "var(--card)",
               borderRadius: "var(--radius)",
-              padding: "2rem",
+              padding: "clamp(1.25rem, 4vw, 2rem)",
               boxShadow: "var(--shadow-sm)",
               border: "1px solid var(--border)"
             }}
