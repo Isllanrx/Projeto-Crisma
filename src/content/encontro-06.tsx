@@ -12,8 +12,8 @@ export default function Encontro06() {
       </p>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro6/image1.webp" alt="Maria" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro6/image2.webp" alt="Casamento de Maria e José" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro6/image1.jpg" alt="Maria" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro6/image2.jpg" alt="Casamento de Maria e José" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h2>Citações Bíblicas sobre Maria</h2>

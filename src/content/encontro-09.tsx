@@ -43,7 +43,7 @@ export default function Encontro09() {
 
       <h2>As Quatro Vocações</h2>
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro9/image1.webp" alt="Vocações" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro9/image1.jpg" alt="Vocações" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
       <h3>1. Vocação Sacerdotal</h3>

@@ -25,12 +25,13 @@ export const encontros: Encontro[] = [
   { id: 13, titulo: "Promessas",                subtitulo: "Os votos e compromissos com Deus",        secao: "Vida Cristã",          cor: "teal",     badge: "E13" },
   { id: 14, titulo: "Novembro — Almas",         subtitulo: "A oração pelos fiéis defuntos",           secao: "Vida Cristã",          cor: "teal",     badge: "E14" },
   { id: 15, titulo: "Advento e Natal",          subtitulo: "O tempo de espera e a vinda de Cristo",   secao: "Vida Cristã",          cor: "teal",     badge: "E15" },
-  { id: 16, titulo: "Antigo Testamento",        subtitulo: "A eleição do povo de Deus e a preparação para o Messias", secao: "História e Teologia", cor: "vermelho", badge: "E16" },
-  { id: 17, titulo: "Novo Testamento",          subtitulo: "O testemunho dos primeiros discípulos de Jesus", secao: "História e Teologia", cor: "vermelho", badge: "E17" },
-  { id: 18, titulo: "Cartas e Apocalipse",      subtitulo: "As cartas de Paulo e a visão de João",   secao: "História e Teologia",  cor: "vermelho", badge: "E18" },
-  { id: 19, titulo: "Reforma Protestante",      subtitulo: "A Reforma e a Contrarreforma Católica",  secao: "História e Teologia",  cor: "vermelho", badge: "E19" },
-  { id: 20, titulo: "Escatologia",              subtitulo: "Os mistérios finais à luz da fé cristã", secao: "Escatologia e Missão", cor: "roxo",     badge: "E20" },
-  { id: 21, titulo: "Missão do Crismado",       subtitulo: "O confirmado como testemunha de Cristo no mundo", secao: "Escatologia e Missão", cor: "dourado", badge: "E21" },
+  { id: 16, titulo: "Antigo Testamento (Parte 1)", subtitulo: "A Criação, os Patriarcas e o Êxodo", secao: "História e Teologia", cor: "vermelho", badge: "E16" },
+  { id: 17, titulo: "Antigo Testamento (Parte 2)", subtitulo: "A Terra Prometida, os Reis e os Profetas", secao: "História e Teologia", cor: "vermelho", badge: "E17" },
+  { id: 18, titulo: "Novo Testamento",          subtitulo: "O testemunho dos primeiros discípulos de Jesus", secao: "História e Teologia", cor: "vermelho", badge: "E18" },
+  { id: 19, titulo: "Cartas e Apocalipse",      subtitulo: "As cartas de Paulo e a visão de João",   secao: "História e Teologia",  cor: "vermelho", badge: "E19" },
+  { id: 20, titulo: "Reforma Protestante",      subtitulo: "A Reforma e a Contrarreforma Católica",  secao: "História e Teologia",  cor: "vermelho", badge: "E20" },
+  { id: 21, titulo: "Escatologia",              subtitulo: "Os mistérios finais à luz da fé cristã", secao: "Escatologia e Missão", cor: "roxo",     badge: "E21" },
+  { id: 22, titulo: "Missão do Crismado",       subtitulo: "O confirmado como testemunha de Cristo no mundo", secao: "Escatologia e Missão", cor: "dourado", badge: "E22" },
 ];
 
 export const secoes = [

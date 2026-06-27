@@ -1,147 +1,122 @@
+import Image from 'next/image';
+import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
-export default function Encontro20() {
+export default function Encontro19() {
   return (
     <>
-      <ContentBlock type="definition" label="O que é Escatologia?">
-        Do grego <em>eschatos</em> (último) + <em>logos</em> (estudo). A Escatologia é o ramo
-        da teologia que trata das <strong>realidades últimas</strong>: o que acontece após a
-        morte, o fim dos tempos e a consumação de todas as coisas em Deus.
+      <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0 1.5rem" }}>
+        <EnhancedImage src="/imagens/encontro20/image1.webp" alt="Reforma Protestante" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+      </div>
+
+      <h2>Contexto da Reforma</h2>
+      <p>
+        No início do século XVI, a Igreja Católica enfrentava sérios problemas internos: corrupção
+        no clero, venda de indulgências, nepotismo e falta de formação dos sacerdotes. O humanismo
+        renascentista e a invenção da imprensa por Gutenberg (~1450) criaram um ambiente propício
+        para questionamentos.
+      </p>
+
+      <h2>Martinho Lutero e as 95 Teses (1517)</h2>
+      <ContentBlock type="definition" label="31 de outubro de 1517">
+        Martinho Lutero, frade agostiniano e professor de teologia em Wittenberg (Alemanha),
+        afixou suas <strong>95 Teses</strong> na porta da catedral — uma lista de críticas à
+        venda de indulgências. Esse ato é considerado o marco inicial da Reforma Protestante.
       </ContentBlock>
 
-      <ContentBlock type="verse" label="Hebreus 11,1">
-        "A fé é fundamento daquilo que ainda se espera e a prova de realidades que não se veem."
-      </ContentBlock>
-
-      <p>O apóstolo São Paulo, falando do Reino de Deus, dá a estas realidades várias dimensões:</p>
+      <p>Principais pontos da teologia de Lutero:</p>
       <ul>
-        <li>instaurar todas as coisas em Cristo;</li>
-        <li>reconciliação de todos os homens e de todas as coisas em Cristo;</li>
-        <li>nova criação e nova humanidade;</li>
-        <li>libertação escatológica da criação da vaidade, da injustiça e da morte e ressurreição
-        final dos mortos em Cristo.</li>
+        <li><strong>Sola Scriptura:</strong> somente a Bíblia como autoridade — rejeição do Magistério</li>
+        <li><strong>Sola Fide:</strong> justificação somente pela fé — rejeição das obras</li>
+        <li><strong>Sola Gratia:</strong> somente pela graça de Deus</li>
+        <li>Rejeição do papado, do purgatório, de 5 sacramentos e do celibato clerical</li>
+        <li>Tradução da Bíblia para o alemão vernáculo (1522)</li>
       </ul>
 
-      <h2>As Quatro Últimas Coisas</h2>
-      <p>
-        A tradição católica identifica quatro realidades das quais nenhum ser humano pode escapar:
-      </p>
+      <ContentBlock type="warn">
+        Lutero retirou 7 livros do Antigo Testamento do cânone bíblico (os chamados
+        "deuterocanônicos"), reduzindo a Bíblia de 73 para 66 livros. A Igreja Católica mantém
+        os 73 livros definidos no Concílio de Hipona (393 d.C.) e confirmados em Trento.
+      </ContentBlock>
 
-      <h3>1. A Morte</h3>
+      <h2>Propagação da Reforma</h2>
       <p>
-        A morte é a separação da alma do corpo. Para o cristão, não é o fim — é uma passagem
-        para a vida eterna. "Para mim, a vida é Cristo, e morrer é lucro" (Fl 1,21). A Igreja
-        ensina que cada ser humano morre uma única vez (Hb 9,27) — não existe reencarnação.
-      </p>
-
-      <h3>2. O Juízo</h3>
-      <p>
-        A Igreja distingue dois juízos:
+        Após Lutero, surgiram outros reformadores com teologias próprias:
       </p>
       <ul>
-        <li>
-          <strong>Juízo Particular:</strong> imediatamente após a morte individual, cada alma
-          é julgada por Deus segundo suas obras e a acolhida ou recusa da graça divina
-        </li>
-        <li>
-          <strong>Juízo Final (Universal):</strong> no fim dos tempos, quando Cristo voltar em
-          glória, haverá a ressurreição dos mortos e o julgamento de todos os seres humanos —
-          corpo e alma reunidos
-        </li>
+        <li><strong>João Calvino</strong> (Genebra) — predestinação; Calvinismo/Presbiterianismo</li>
+        <li><strong>Ulrico Zuínglio</strong> (Zurique) — reforma radical do culto</li>
+        <li><strong>Henrique VIII</strong> (Inglaterra) — criou a Igreja Anglicana por motivações políticas (divórcio), não teológicas</li>
+        <li><strong>Anabatistas</strong> — batismo apenas de adultos; origem dos Batistas e Menonitas</li>
       </ul>
 
-      <ContentBlock type="verse" label="Mateus 25,31-32.34.41">
-        "Quando o Filho do Homem vier em sua glória... todas as nações serão reunidas diante
-        dele... 'Vinde, benditos de meu Pai, herdai o Reino... Apartai-vos de mim, malditos,
-        para o fogo eterno.'"
-      </ContentBlock>
-
-      <h3>3. O Inferno</h3>
+      <h2>A Contrarreforma Católica</h2>
       <p>
-        O inferno é o estado de separação eterna e definitiva de Deus — para quem, em plena
-        liberdade, O rejeitou. Não é uma punição arbitrária de Deus, mas a consequência de uma
-        escolha humana.
+        A Igreja Católica respondeu à Reforma com um processo profundo de renovação interna,
+        combatendo abusos e reafirmando sua doutrina.
       </p>
-      <ContentBlock type="verse" label="Dostoiévski — Os Irmãos Karamazov">
-        "Pergunto-me: o que significa o inferno? Afirmo: a incapacidade para amar."
-      </ContentBlock>
-      <ContentBlock type="verse" label="Mateus 13,41-42">
-        "O Filho do Homem enviará seus anjos, e eles recolherão do seu reino todos os
-        escândalos e todos os que praticam o mal, e os lançarão na fornalha de fogo."
+
+      <h3>Concílio de Trento (1545–1563)</h3>
+      <ContentBlock type="definition" label="Concílio de Trento">
+        O mais longo concílio da história (18 anos), convocado pelo Papa Paulo III. Definiu
+        formalmente a doutrina católica em resposta ao protestantismo:
+        <br /><br />
+        <strong>Confirmou:</strong> os 7 sacramentos, os 73 livros da Bíblia, o purgatório,
+        a intercessão dos santos, o valor das obras junto à fé, o celibato clerical, a
+        Tradição como fonte de Revelação ao lado da Escritura.
+        <br /><br />
+        <strong>Reformou:</strong> formação obrigatória de sacerdotes em seminários, proibição
+        de venda de cargos eclesiásticos e de indulgências por dinheiro.
       </ContentBlock>
 
-      <h3>4. O Paraíso (Céu)</h3>
-      <p>
-        O céu é a vida plena em Deus — a <em>Visão Beatífica</em>, contemplar a Deus face a
-        face. É o estado de felicidade perfeita e eterna para os que viveram em graça.
-      </p>
-      <ContentBlock type="verse" label="Apocalipse 21,4">
-        "Ele enxugará toda lágrima dos seus olhos. A morte não existirá mais, nem luto, nem
-        choro, nem dor, porque as primeiras coisas passaram."
-      </ContentBlock>
-      <ContentBlock type="verse" label="Apocalipse 21,2">
-        "Vi a cidade santa, a nova Jerusalém, descer do céu, de junto de Deus, adornada como
-        uma noiva que se enfeitou para o seu esposo."
-      </ContentBlock>
-      <ContentBlock type="verse" label="1 Coríntios 2,9">
-        "O que os olhos não viram, nem ouvidos ouviram, nem entrou no coração do ser humano,
-        é o que Deus preparou para os que o amam."
+      <h3>Companhia de Jesus — Os Jesuítas</h3>
+      <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
+        <EnhancedImage src="/imagens/encontro20/image2.webp" alt="Inácio de Loyola" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+      </div>
+      <ContentBlock type="definition" label="Companhia de Jesus (1540)">
+        Fundada por <strong>Santo Inácio de Loyola</strong> (basco, ex-militar), a Companhia
+        de Jesus foi a principal força da Contrarreforma. Os jesuítas se dedicavam à educação,
+        missões e defesa da fé. São Francisco Xavier levou o Evangelho à Índia e ao Japão.
+        No Brasil, os jesuítas chegaram em 1549 com o Padre Manuel da Nóbrega.
       </ContentBlock>
 
-      <h2>O Purgatório</h2>
-      <ContentBlock type="definition" label="Purgatório — CIC §1030-1032">
-        Os que morrem na graça e na amizade de Deus, mas ainda imperfeitamente purificados,
-        passam por uma purificação final antes de entrar na glória do céu. A Igreja chama de
-        purgatório a essa purificação última, totalmente distinta do castigo dos condenados.
-        A Igreja recomenda esmolas, indulgências e obras de penitência pelos defuntos.
-      </ContentBlock>
-      <ContentBlock type="verse" label="Lucas 12,47-48">
-        "O servo que, apesar de conhecer a vontade de seu Senhor, nada preparou e lhe
-        desobedeceu, será açoitado com numerosos golpes. Mas aquele que, ignorando a vontade de
-        seu Senhor, fizer coisas repreensíveis, será açoitado com poucos golpes."
-      </ContentBlock>
-      <ContentBlock type="verse" label="Lucas 12,58-59">
-        "Faze o possível para entrar em acordo com ele pelo caminho... Não sairás dali até
-        pagares o último centavo."
-      </ContentBlock>
-      <ContentBlock type="verse" label="2 Macabeus 12,46">
-        "Santo e piedoso é o pensamento de orar pelos mortos, para que sejam liberados dos
-        seus pecados."
-      </ContentBlock>
-
-      <h2>A Escatologia no Credo</h2>
-      <p>
-        O Credo dos Apóstolos resume a escatologia cristã nas suas últimas linhas:
-      </p>
-      <ContentBlock type="verse">
-        "Creio na ressurreição da carne, na vida eterna. Amém."
-      </ContentBlock>
-      <p>O Credo Niceno-Constantinopolitano (que rezamos na Missa) proclama:</p>
-      <ContentBlock type="verse">
-        "Espero a ressurreição dos mortos e a vida do mundo que há de vir."
-      </ContentBlock>
-
-      <h2>Perguntas Frequentes</h2>
-
-      <ContentBlock type="info" label="Existe um fogo literal no inferno?">
-        A Igreja não define se o fogo é físico ou metafórico. O que é certo é a separação
-        definitiva de Deus — o que para a alma criada para Ele é o maior sofrimento possível.
-      </ContentBlock>
-
-      <ContentBlock type="info" label="Alguém já foi condenado ao inferno?">
-        A Igreja nunca declarou oficialmente nenhuma pessoa condenada (apenas declarou santos).
-        Jesus advertiu sobre o inferno para nos levar à conversão — não para nos paralisar.
-      </ContentBlock>
-
-      <ContentBlock type="info" label="E as crianças que morrem sem batismo?">
-        A Igreja reza com esperança pela salvação dessas crianças, confiando na misericórdia de
-        Deus que "quer que todos os homens sejam salvos" (1Tm 2,4). O CIC §1261 afirma que
-        podemos confiar essas crianças à misericórdia divina.
-      </ContentBlock>
+      <h2>Impacto na Bíblia</h2>
+      <table style={{ width: "100%", borderCollapse: "collapse", margin: "1rem 0" }}>
+        <thead>
+          <tr style={{ background: "var(--primary-bg)" }}>
+            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Aspecto</th>
+            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Igreja Católica</th>
+            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Igrejas Protestantes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Número de livros</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>73 (46 AT + 27 NT)</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>66 (39 AT + 27 NT)</td>
+          </tr>
+          <tr style={{ background: "var(--primary-bg)" }}>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Livros excluídos</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>—</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Tobias, Judite, 1-2 Macabeus, Sabedoria, Eclesiástico, Baruc</td>
+          </tr>
+          <tr>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Autoridade</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Bíblia + Tradição + Magistério</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Somente a Bíblia (Sola Scriptura)</td>
+          </tr>
+          <tr style={{ background: "var(--primary-bg)" }}>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Canon definido por</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Concílio de Hipona (393) + Trento (1546)</td>
+            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Lutero seguiu lista judaica (século I d.C.)</td>
+          </tr>
+        </tbody>
+      </table>
 
       <ContentBlock type="tip">
-        A escatologia cristã não é motivo de medo, mas de esperança. A morte e o julgamento são
-        o pano de fundo que dá sentido à vida presente: cada momento tem valor eterno.
+        A Reforma, apesar dos erros que provocou na unidade cristã, foi usada por Deus para
+        despertar a Igreja para uma renovação necessária. O diálogo ecumênico entre Católicos e
+        Protestantes tem avançado muito nos últimos séculos.
       </ContentBlock>
     </>
   );

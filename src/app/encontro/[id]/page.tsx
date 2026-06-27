@@ -29,6 +29,7 @@ import Encontro18 from "@/content/encontro-18";
 import Encontro19 from "@/content/encontro-19";
 import Encontro20 from "@/content/encontro-20";
 import Encontro21 from "@/content/encontro-21";
+import Encontro22 from "@/content/encontro-22";
 
 function getEncontroComponent(id: number) {
   switch (id) {
@@ -53,6 +54,7 @@ function getEncontroComponent(id: number) {
     case 19: return Encontro19;
     case 20: return Encontro20;
     case 21: return Encontro21;
+    case 22: return Encontro22;
     default: return null;
   }
 }

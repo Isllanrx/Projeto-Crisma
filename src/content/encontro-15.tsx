@@ -89,7 +89,7 @@ export default function Encontro15() {
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
         <EnhancedImage src="/imagens/encontro15/image3.webp" alt="Presépio" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-        <EnhancedImage src="/imagens/encontro15/image4.webp" alt="Natal" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro15/image4.jpg" alt="Natal" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
     </>
   );

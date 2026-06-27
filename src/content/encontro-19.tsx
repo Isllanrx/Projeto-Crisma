@@ -1,122 +1,135 @@
-import Image from 'next/image';
-import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
+import { EnhancedImage } from "@/components/EnhancedImage";
 
 export default function Encontro19() {
   return (
     <>
-      <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1rem 0 1.5rem" }}>
-        <EnhancedImage src="/imagens/encontro19/image1.webp" alt="Reforma Protestante" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-      </div>
-
-      <h2>Contexto da Reforma</h2>
       <p>
-        No início do século XVI, a Igreja Católica enfrentava sérios problemas internos: corrupção
-        no clero, venda de indulgências, nepotismo e falta de formação dos sacerdotes. O humanismo
-        renascentista e a invenção da imprensa por Gutenberg (~1450) criaram um ambiente propício
-        para questionamentos.
+        Além dos Evangelhos e dos Atos, o Novo Testamento contém <strong>21 cartas</strong> e o
+        livro do Apocalipse — textos que ensinaram, consolaram e orientaram as primeiras
+        comunidades cristãs.
       </p>
 
-      <h2>Martinho Lutero e as 95 Teses (1517)</h2>
-      <ContentBlock type="definition" label="31 de outubro de 1517">
-        Martinho Lutero, frade agostiniano e professor de teologia em Wittenberg (Alemanha),
-        afixou suas <strong>95 Teses</strong> na porta da catedral — uma lista de críticas à
-        venda de indulgências. Esse ato é considerado o marco inicial da Reforma Protestante.
-      </ContentBlock>
+      <EnhancedImage src="/imagens/encontro19/image1.jpg" alt="São Paulo escrevendo" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto", margin: "1.5rem 0" }} />
 
-      <p>Principais pontos da teologia de Lutero:</p>
-      <ul>
-        <li><strong>Sola Scriptura:</strong> somente a Bíblia como autoridade — rejeição do Magistério</li>
-        <li><strong>Sola Fide:</strong> justificação somente pela fé — rejeição das obras</li>
-        <li><strong>Sola Gratia:</strong> somente pela graça de Deus</li>
-        <li>Rejeição do papado, do purgatório, de 5 sacramentos e do celibato clerical</li>
-        <li>Tradução da Bíblia para o alemão vernáculo (1522)</li>
-      </ul>
-
-      <ContentBlock type="warn">
-        Lutero retirou 7 livros do Antigo Testamento do cânone bíblico (os chamados
-        "deuterocanônicos"), reduzindo a Bíblia de 73 para 66 livros. A Igreja Católica mantém
-        os 73 livros definidos no Concílio de Hipona (393 d.C.) e confirmados em Trento.
-      </ContentBlock>
-
-      <h2>Propagação da Reforma</h2>
+      <h2>As Cartas de Paulo</h2>
       <p>
-        Após Lutero, surgiram outros reformadores com teologias próprias:
-      </p>
-      <ul>
-        <li><strong>João Calvino</strong> (Genebra) — predestinação; Calvinismo/Presbiterianismo</li>
-        <li><strong>Ulrico Zuínglio</strong> (Zurique) — reforma radical do culto</li>
-        <li><strong>Henrique VIII</strong> (Inglaterra) — criou a Igreja Anglicana por motivações políticas (divórcio), não teológicas</li>
-        <li><strong>Anabatistas</strong> — batismo apenas de adultos; origem dos Batistas e Menonitas</li>
-      </ul>
-
-      <h2>A Contrarreforma Católica</h2>
-      <p>
-        A Igreja Católica respondeu à Reforma com um processo profundo de renovação interna,
-        combatendo abusos e reafirmando sua doutrina.
+        São 13 cartas atribuídas ao Apóstolo Paulo, escritas entre ~50 e 67 d.C. — as mais
+        antigas escritas do Novo Testamento.
       </p>
 
-      <h3>Concílio de Trento (1545–1563)</h3>
-      <ContentBlock type="definition" label="Concílio de Trento">
-        O mais longo concílio da história (18 anos), convocado pelo Papa Paulo III. Definiu
-        formalmente a doutrina católica em resposta ao protestantismo:
-        <br /><br />
-        <strong>Confirmou:</strong> os 7 sacramentos, os 73 livros da Bíblia, o purgatório,
-        a intercessão dos santos, o valor das obras junto à fé, o celibato clerical, a
-        Tradição como fonte de Revelação ao lado da Escritura.
-        <br /><br />
-        <strong>Reformou:</strong> formação obrigatória de sacerdotes em seminários, proibição
-        de venda de cargos eclesiásticos e de indulgências por dinheiro.
-      </ContentBlock>
-
-      <h3>Companhia de Jesus — Os Jesuítas</h3>
-      <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro19/image2.webp" alt="Inácio de Loyola" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
-      </div>
-      <ContentBlock type="definition" label="Companhia de Jesus (1540)">
-        Fundada por <strong>Santo Inácio de Loyola</strong> (basco, ex-militar), a Companhia
-        de Jesus foi a principal força da Contrarreforma. Os jesuítas se dedicavam à educação,
-        missões e defesa da fé. São Francisco Xavier levou o Evangelho à Índia e ao Japão.
-        No Brasil, os jesuítas chegaram em 1549 com o Padre Manuel da Nóbrega.
-      </ContentBlock>
-
-      <h2>Impacto na Bíblia</h2>
       <table style={{ width: "100%", borderCollapse: "collapse", margin: "1rem 0" }}>
         <thead>
           <tr style={{ background: "var(--primary-bg)" }}>
-            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Aspecto</th>
-            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Igreja Católica</th>
-            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Igrejas Protestantes</th>
+            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Carta</th>
+            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Destinatário</th>
+            <th style={{ padding: "0.5rem 0.75rem", textAlign: "left", border: "1px solid var(--border)" }}>Tema central</th>
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Número de livros</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>73 (46 AT + 27 NT)</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>66 (39 AT + 27 NT)</td>
-          </tr>
-          <tr style={{ background: "var(--primary-bg)" }}>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Livros excluídos</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>—</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Tobias, Judite, 1-2 Macabeus, Sabedoria, Eclesiástico, Baruc</td>
-          </tr>
-          <tr>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Autoridade</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Bíblia + Tradição + Magistério</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Somente a Bíblia (Sola Scriptura)</td>
-          </tr>
-          <tr style={{ background: "var(--primary-bg)" }}>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Canon definido por</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Concílio de Hipona (393) + Trento (1546)</td>
-            <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>Lutero seguiu lista judaica (século I d.C.)</td>
-          </tr>
+          {[
+            ["Romanos", "Igreja em Roma", "Justificação pela fé em Cristo"],
+            ["1 Coríntios", "Igreja em Corinto", "Divisões, imoralidade, dons do Espírito, ressurreição"],
+            ["2 Coríntios", "Igreja em Corinto", "Defesa do apostolado de Paulo"],
+            ["Gálatas", "Igrejas da Galácia", "Liberdade em Cristo; lei vs. graça"],
+            ["Efésios", "Igreja em Éfeso", "A Igreja como Corpo de Cristo; unidade"],
+            ["Filipenses", "Igreja em Filipos", "Alegria e humildade de Cristo"],
+            ["Colossenses", "Igreja em Colossos", "Cristo como primazia de toda a criação"],
+            ["1 Tessalonicenses", "Igreja em Tessalônica", "Esperança na volta de Cristo"],
+            ["2 Tessalonicenses", "Igreja em Tessalônica", "A vinda do Senhor e a apostasia"],
+            ["1 Timóteo", "Timóteo (bispo)", "Organização da Igreja; função pastoral"],
+            ["2 Timóteo", "Timóteo", "Perseverança na fé; testamento de Paulo"],
+            ["Tito", "Tito (bispo em Creta)", "Nomeação de presbíteros; vida cristã"],
+            ["Filêmon", "Filêmon", "Perdão ao escravo Onésimo"],
+          ].map(([carta, dest, tema], i) => (
+            <tr key={carta} style={{ background: i % 2 === 1 ? "var(--primary-bg)" : undefined }}>
+              <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}><strong>{carta}</strong></td>
+              <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>{dest}</td>
+              <td style={{ padding: "0.5rem 0.75rem", border: "1px solid var(--border)" }}>{tema}</td>
+            </tr>
+          ))}
         </tbody>
       </table>
 
+      <ContentBlock type="verse" label="Filipenses 4,13">
+        "Tudo posso naquele que me fortalece."
+      </ContentBlock>
+      <ContentBlock type="verse" label="Romanos 8,28">
+        "Sabemos que tudo concorre para o bem daqueles que amam a Deus."
+      </ContentBlock>
+
+      <h2>Carta aos Hebreus</h2>
+      <p>
+        Autor desconhecido (tradição associava a Paulo), destinada a cristãos de origem judaica
+        tentados a voltar ao judaísmo. Apresenta Jesus como <strong>Sumo Sacerdote eterno</strong>{" "}
+        segundo a ordem de Melquisedeque, e o sacrifício da cruz como cumprimento definitivo dos
+        sacrifícios do AT.
+      </p>
+
+      <h2>Carta de Tiago</h2>
+      <p>
+        Escrita por Tiago, "irmão do Senhor" e bispo de Jerusalém, é eminentemente prática:
+        a fé verdadeira se manifesta em obras de misericórdia.
+      </p>
+      <ContentBlock type="verse" label="Tiago 2,17">
+        "Assim também a fé, se não tiver obras, é morta por si mesma."
+      </ContentBlock>
+
+      <h2>Cartas de Pedro</h2>
+      <ul>
+        <li>
+          <strong>1 Pedro:</strong> endereçada a cristãos perseguidos no Império Romano —
+          encorajamento para suportar o sofrimento a exemplo de Cristo
+        </li>
+        <li>
+          <strong>2 Pedro:</strong> alerta contra falsos profetas; certeza da volta de Cristo;
+          "para o Senhor, um dia é como mil anos" (2Pe 3,8)
+        </li>
+      </ul>
+
+      <h2>Cartas de João</h2>
+      <ul>
+        <li><strong>1 João:</strong> "Deus é amor" (1Jo 4,8); combate o docetismo (heresia)</li>
+        <li><strong>2 João:</strong> breve carta à "Senhora eleita" — não receber quem nega a encarnação</li>
+        <li><strong>3 João:</strong> elogio à hospitalidade cristã</li>
+      </ul>
+
+      <h2>Carta de Judas</h2>
+      <p>
+        Combate os falsos mestres que distorciam a graça de Deus em libertinagem. Cita o livro
+        apócrifo de Enoque.
+      </p>
+
+      <EnhancedImage src="/imagens/encontro19/image2.jpg" alt="A Jerusalém Celeste no Apocalipse" width={560} height={300} style={{ borderRadius: "var(--radius)", width: "100%", height: "auto", margin: "1.5rem 0" }} />
+
+      <h2>O Apocalipse</h2>
+      <ContentBlock type="definition" label="O que é o Apocalipse?">
+        Do grego <em>apokalypsis</em> = "revelação". O livro do Apocalipse não é um texto de
+        terror ou previsão de catástrofes. É uma <strong>carta de esperança</strong> para cristãos
+        perseguidos pelo Império Romano. O número 666 representaria o Imperador Nero.
+      </ContentBlock>
+
+      <ul>
+        <li><strong>Autor:</strong> João (no exílio na ilha de Patmos)</li>
+        <li><strong>Data:</strong> ~95 d.C. (reinado de Domiciano)</li>
+        <li><strong>Destinatários:</strong> sete igrejas da Ásia Menor</li>
+        <li><strong>Gênero:</strong> literatura apocalíptica — linguagem simbólica (números, cores, animais)</li>
+      </ul>
+
+      <ContentBlock type="verse" label="Apocalipse 21,4">
+        "Ele enxugará toda lágrima dos seus olhos. A morte não existirá mais, nem luto, nem
+        choro, nem dor, porque as primeiras coisas passaram."
+      </ContentBlock>
+
+      <ContentBlock type="verse" label="Apocalipse 21,2">
+        "Vi a cidade santa, a nova Jerusalém, descer do céu, de junto de Deus, adornada como
+        uma noiva que se enfeitou para o seu esposo."
+      </ContentBlock>
+
       <ContentBlock type="tip">
-        A Reforma, apesar dos erros que provocou na unidade cristã, foi usada por Deus para
-        despertar a Igreja para uma renovação necessária. O diálogo ecumênico entre Católicos e
-        Protestantes tem avançado muito nos últimos séculos.
+        O Apocalipse termina com um convite: "Ven, Senhor Jesus!" (Ap 22,20). A mensagem central
+        é que, apesar das perseguições, Cristo é o Senhor da história e a vitória final pertence
+        a Ele.
       </ContentBlock>
     </>
   );

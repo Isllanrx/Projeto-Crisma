@@ -21,7 +21,7 @@ export default function Encontro02() {
       </ContentBlock>
 
       <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap", margin: "1.5rem 0" }}>
-        <EnhancedImage src="/imagens/encontro2/image1.webp" alt="Quaresma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
+        <EnhancedImage src="/imagens/encontro2/image1.jpg" alt="Quaresma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
         <EnhancedImage src="/imagens/encontro2/image2.webp" alt="Calendário da Quaresma" width={280} height={200} style={{ borderRadius: "var(--radius)", objectFit: "cover" }} />
       </div>
 
