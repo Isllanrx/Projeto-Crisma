@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChevronLeft, ChevronRight, Home } from "lucide-react";
+import { ChevronLeft, Home } from "lucide-react";
 import { encontros, corMap } from "@/data/encontros";
 import { Sidebar } from "@/components/Sidebar";
 import { MobileBar } from "@/components/MobileBar";
@@ -31,33 +31,30 @@ import Encontro20 from "@/content/encontro-20";
 import Encontro21 from "@/content/encontro-21";
 import Encontro22 from "@/content/encontro-22";
 
-function getEncontroComponent(id: number) {
-  switch (id) {
-    case 1: return Encontro01;
-    case 2: return Encontro02;
-    case 3: return Encontro03;
-    case 4: return Encontro04;
-    case 5: return Encontro05;
-    case 6: return Encontro06;
-    case 7: return Encontro07;
-    case 8: return Encontro08;
-    case 9: return Encontro09;
-    case 10: return Encontro10;
-    case 11: return Encontro11;
-    case 12: return Encontro12;
-    case 13: return Encontro13;
-    case 14: return Encontro14;
-    case 15: return Encontro15;
-    case 16: return Encontro16;
-    case 17: return Encontro17;
-    case 18: return Encontro18;
-    case 19: return Encontro19;
-    case 20: return Encontro20;
-    case 21: return Encontro21;
-    case 22: return Encontro22;
-    default: return null;
-  }
-}
+const encontroComponents: Record<number, React.ComponentType> = {
+  1: Encontro01,
+  2: Encontro02,
+  3: Encontro03,
+  4: Encontro04,
+  5: Encontro05,
+  6: Encontro06,
+  7: Encontro07,
+  8: Encontro08,
+  9: Encontro09,
+  10: Encontro10,
+  11: Encontro11,
+  12: Encontro12,
+  13: Encontro13,
+  14: Encontro14,
+  15: Encontro15,
+  16: Encontro16,
+  17: Encontro17,
+  18: Encontro18,
+  19: Encontro19,
+  20: Encontro20,
+  21: Encontro21,
+  22: Encontro22,
+};
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -87,12 +84,7 @@ export default async function EncontroPage({ params }: Props) {
   const ant  = idx > 0 ? encontros[idx - 1] : null;
   const prox = idx < encontros.length - 1 ? encontros[idx + 1] : null;
 
-  let Conteudo: React.ComponentType | null = null;
-  try {
-    Conteudo = getEncontroComponent(encontro.id);
-  } catch {
-    // conteúdo ainda não gerado
-  }
+  const Conteudo: React.ComponentType | null = encontroComponents[encontro.id] ?? null;
 
   return (
     <div style={{ display: "flex", minHeight: "100vh", background: "var(--bg)" }}>

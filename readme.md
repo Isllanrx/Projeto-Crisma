@@ -1,51 +1,69 @@
-# Crisma — Formação para a Confirmação
+# Formação para a Crisma
 
-Site de acompanhamento das aulas de Crisma (Confirmação Católica) para jovens catequizandos e catequistas. Construído sob a **Arquitetura Padrão 2026** (Feature-Sliced Design) com Next.js 16.2.9 e React 19, implantado nativamente na Vercel.
+Material de estudo para o Sacramento da Confirmação, desenvolvido como plataforma web interativa para catequizandos.
 
-## 🚀 Novidades e Melhorias (100% UI/UX)
-- **Gamificação Integrada:** Quiz interativo de 15 questões (fáceis, médias, difíceis) ao final de cada módulo com tracking de progresso (acertos e erros).
-- **Tema Claro/Escuro:** Suporte completo via `next-themes` respeitando a paleta de cores litúrgicas da Igreja Católica em ambos os modos (WCAG AA).
-- **Paginação Inteligente:** Conteúdo renderizado nativamente no Server e fatiado fluidamente no Client via `PaginationWrapper` preservando indexação SEO.
-- **Responsividade Absoluta:** Tabelas otimizadas para Mobile (`overflow-x-auto`), imagens redimensionadas globalmente para melhor experiência de leitura e textos rigorosamente justificados.
-- **Topbar Simplificada:** Foco em usabilidade mobile contendo apenas Botão Home, Título do Módulo e Chaveador de Temas.
+## Visão Geral
 
-## 💻 Desenvolvimento
+Aplicação Next.js com 22 encontros de formação organizados em sete módulos temáticos. Cada encontro é composto por conteúdo paginado e encerrado com um questionário de revisão.
 
-```bash
-npm run dev        # http://localhost:3000
-npm run build      # build de produção
-npm run lint       # ESLint
+**Ministrado por:** Andressa Regattieri
+
+## Módulos
+
+| Módulo | Encontros |
+|--------|-----------|
+| Iniciação Cristã | E1 — E3 |
+| Liturgia e Fé | E4 — E6 |
+| Sacramentos | E7 — E9 |
+| Sagrada Escritura | E10 — E12 |
+| Vida Cristã | E13 — E15 |
+| História e Teologia | E16 — E20 |
+| Escatologia e Missão | E21 — E22 |
+
+## Stack
+
+- **Framework:** Next.js 16 (App Router, geração estática)
+- **UI:** React 19 + TypeScript strict + Tailwind CSS 4
+- **Ícones:** Lucide React
+- **Fontes:** Cinzel, Lora, Inter via `next/font`
+- **Deploy:** Vercel
+
+## Estrutura
+
+```
+src/
+  app/
+    page.tsx                     # Página inicial com grade de encontros
+    oracoes/page.tsx             # Página de orações
+    encontro/[id]/page.tsx       # Rota dinâmica de cada encontro
+  components/
+    ContentBlock.tsx             # Blocos tipados (definição, versículo, aviso, etc.)
+    EnhancedImage.tsx            # Imagem com fundo desfocado
+    PagedContent.tsx             # Paginação por seção H2 com transição para quiz
+    Quiz.tsx                     # Questionário de revisão por encontro
+    Sidebar.tsx / MobileBar.tsx  # Navegação lateral e barra mobile
+    ThemeToggle.tsx              # Alternância de tema claro/escuro
+    Footer.tsx
+  content/
+    encontro-01.tsx              # Conteúdo estático de cada encontro
+    ...
+    encontro-22.tsx
+  data/
+    encontros.ts                 # Metadados e mapeamento de cores
+    perguntas.ts                 # Banco de questões por encontro
+conversor/
+  convert_docs.py                # Conversão local de .docx para .md (uso interno)
 ```
 
-## 📂 Arquitetura Multi-Agentes (Padrão 2026)
-O repositório é autogerenciado por IA seguindo a convenção global consolidada na pasta `.claude/`. Todas as decisões técnicas (`decisions/`), planejamento estratégico (`plans/`) e regras de segurança (`context/`) residem ali. Consulte o `CLAUDE.md` e o `AGENTS.md` na raiz para injetar as diretivas base.
-
-## 🖼️ Extração de imagens e conversão
-
-Os documentos-fonte ficam em `../documentos_crisma/`. Execute de dentro da raiz:
+## Desenvolvimento
 
 ```bash
-# Extrai imagens dos DOCX/PPTX para public/imagens/
-python conversor/extract_images.py
-
-# Converte todos os documentos para Markdown (requer Docling)
-pip install -r conversor/requirements.txt
-python conversor/convert_docs.py
+npm install
+npm run dev      # http://localhost:3000
+npm run build
+npm run lint
 ```
 
-## 🎨 Design System
+## Licença
 
-Tema litúrgico via CSS custom properties definido em `src/app/globals.css`:
-
-| Variável | Uso |
-|----------|-----|
-| `--primary` / `--primary-dim` | Roxo litúrgico (principal) |
-| `--gold` / `--gold-bright` | Dourado (acentos, h2 border) |
-| `--primary-deep` | Roxo escuro (hero, sidebar header) |
-| `--text` / `--text2` / `--text3` | Hierarquia de texto (contraste WCAG AA) |
-
-- **Fontes:** Cinzel (marca/hero) · Lora (conteúdo/headings) · Inter (UI)
-- **Ícones:** lucide-react (Uso mandatório no lugar de emojis)
-
-## 📦 Deploy
-A integração Contínua com a Vercel é direta. Alterações de paths em caixa-alta (Linux) foram mitigadas globalmente e a flag `unoptimized: true` foi provisionada no `next.config.ts`.
+Conteúdo catequético de uso interno paroquial.

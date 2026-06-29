@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock } from "@/components/ContentBlock";
 
@@ -72,10 +71,10 @@ export default function Encontro12() {
       </p>
 
       <ContentBlock type="definition" label="Interpretação do Semeador">
-        🪨 <strong>Caminho:</strong> ouve a mensagem mas o Maligno arranca o que foi semeado<br />
-        🌿 <strong>Solo pedregoso:</strong> recebe com alegria mas abandona na tribulação<br />
-        🌾 <strong>Espinhos:</strong> a preocupação com a vida e o engano das riquezas sufocam a Palavra<br />
-        🌱 <strong>Terra boa:</strong> ouve, entende e dá frutos abundantes
+        <strong>Caminho:</strong> ouve a mensagem mas o Maligno arranca o que foi semeado<br />
+        <strong>Solo pedregoso:</strong> recebe com alegria mas abandona na tribulação<br />
+        <strong>Espinhos:</strong> a preocupação com a vida e o engano das riquezas sufocam a Palavra<br />
+        <strong>Terra boa:</strong> ouve, entende e dá frutos abundantes
       </ContentBlock>
 
       <ContentBlock type="verse">

@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { EnhancedImage } from '@/components/EnhancedImage';
 import { ContentBlock, Steps } from "@/components/ContentBlock";
 

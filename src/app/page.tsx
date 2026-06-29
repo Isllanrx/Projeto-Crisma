@@ -15,8 +15,6 @@ const secaoIcons: Record<string, React.ComponentType<{ size?: number; strokeWidt
 };
 
 export default function Home() {
-  const total = encontros.length;
-
   return (
     <>
       {/* ── Hero litúrgico ─────────────────────── */}

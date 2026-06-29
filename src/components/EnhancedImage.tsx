@@ -2,7 +2,14 @@
 
 import Image from "next/image";
 
-export function EnhancedImage({ src, alt, priority, ...rest }: any) {
+interface EnhancedImageProps {
+  src: string;
+  alt?: string;
+  priority?: boolean;
+  [key: string]: unknown;
+}
+
+export function EnhancedImage({ src, alt, priority }: EnhancedImageProps) {
   return (
     <div 
       className="enhanced-image-wrapper" 
